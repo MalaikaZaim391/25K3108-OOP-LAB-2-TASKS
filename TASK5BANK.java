@@ -33,7 +33,7 @@ public class TASK5BANK {
                         double deposit = s.nextDouble();
                         current_balance += deposit;
                         //new_balance = current_balance + deposit;
-                        System.out.println("Deposit Successful. New Balance = " + current_balance);
+                        System.out.println("Deposit Successful. \nUsername: " + username1 + "\tNew Balance = " + current_balance);
                         System.out.print("\nDo you want to continue. Enter Y(yes)/N(No) only: ");
                         con = s.next();
                         break;
@@ -44,9 +44,9 @@ public class TASK5BANK {
                         //new_balance = current_balance - withdraw;
                         if (withdraw<=current_balance){
                             current_balance -= withdraw;
-                            System.out.println("Withdrawal Successful. Remaining Balance = " + current_balance);
+                            System.out.println("Withdrawal Successful.\nUsername: " + username1 + "\tRemaining Balance = " + current_balance);
                         }else{
-                            System.out.println("Withdrawal Unsuccessful. Current Balance = " + current_balance);
+                            System.out.println("Withdrawal Unsuccessful.\nUsername: " + username1 + "Current Balance = " + current_balance);
                         }
                         System.out.print("\nDo you want to continue. Enter Y(yes)/N(No) only: ");
                         con = s.next();
@@ -54,6 +54,7 @@ public class TASK5BANK {
 
                     case 3:
                         System.out.println("\tShowing Account Status...");
+                        System.out.println("\t\tUsername: " + username1);
                         System.out.println("\t\tAccount Type: Current");
                         System.out.println("\t\tRemaining Balance: " + current_balance);
                         //System.out.println("\t\tAmount after Withdrawal/Deposit: " + new_balance);
